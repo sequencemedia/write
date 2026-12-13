@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/write",
-  "version": "0.2.108",
+  "version": "0.2.109",
   "main": "./write.mjs",
   "type": "module",
   "types": "./write.d.mts",
